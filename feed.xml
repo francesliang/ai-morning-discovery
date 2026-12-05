@@ -11,6 +11,18 @@
     <itunes:image href="https://francesliang.github.io/ai-morning-discovery/ai-morning-discovery-cover.png"/>
 
     <item>
+      <title>2026-12-06</title>
+      <description>2026-12-06 discovery</description>
+      <pubDate>Sun, 06 Dec 2026 06:58:00 +1100</pubDate>
+      <guid isPermaLink="false">2026-12-06</guid>
+      <enclosure
+        url="https://francesliang.github.io/ai-morning-discovery/2026-12-06/podcast.m4a"
+        length="4826444"
+        type="audio/mp4"/>
+      <itunes:duration>00:09:45</itunes:duration>
+    </item>
+
+    <item>
       <title>2026-12-05</title>
       <description>2026-12-05 discovery</description>
       <pubDate>Sat, 05 Dec 2026 07:00:00 +1100</pubDate>
